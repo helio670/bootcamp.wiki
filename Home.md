@@ -5,7 +5,7 @@ The Helio Python Bootcamp will be held in Building 21, Room 183A. Participants a
 **Day 1**: Monday, April 15th 2019
 
 * **08:30-09:00** <b>[Setup](https://github.com/helio670/setup) and System Q & A</b><br />
-Students can arrive early to make sure their systems are working and ask questions about Anaconda, Python 3 and Jupyter setup
+The class starts at 0900, but students can arrive early to make sure their systems are working and ask questions about Anaconda, Python 3 and Jupyter setup
 * **09:00-09:45** [Basic Data Type](https://github.com/helio670/bootcamp/blob/master/data_types/Python_basic_data_types.ipynb)(Jules)
 * **09:45-10:45** [Advanced Data Types](https://github.com/helio670/bootcamp/blob/master/data_types/Python_advanced_data_types.ipynb) (Jules)
 * **10:45-11:00** Break
