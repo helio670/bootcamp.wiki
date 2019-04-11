@@ -1,4 +1,4 @@
-# Welcome to the Helio Python Bootcamp wiki!
+# Welcome to the Helio Python Bootcamp!
 
 **Day 1**: Monday, April 15th
 
