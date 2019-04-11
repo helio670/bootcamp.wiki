@@ -1,6 +1,8 @@
 # Welcome to the Helio Python Bootcamp!
 
-**Day 1**: Monday, April 15th
+The Helio Python Bootcamp will be held in Building 21, Room 183A. Participants are requested to register prior to attending.
+
+**Day 1**: Monday, April 15th 2019
 
 * **08:30-09:00** <b>[Setup](https://github.com/helio670/setup) and System Q & A</b><br />
 Students can arrive early to make sure their systems are working and ask questions about Anaconda, Python 3 and Jupyter setup
