@@ -26,4 +26,4 @@ The class starts at 0900, but students can arrive early to make sure their syste
 * **13:00-14:00** [Python Coding Standards](https://github.com/helio670/bootcamp/blob/master/coding_standards/Python_coding_standards.ipynb) (Brent)
 * **14:00-15:15** Version Control with Git (Carlos)
 * **15:15-15:30** Break
-* **15:30-16:30** Packaging and Deployment (Jules)
+* **15:30-16:30** [Packaging and Deployment]((https://github.com/helio670/bootcamp/blob/master/packaging_deployment/package_development.ipynb) (Jules)
