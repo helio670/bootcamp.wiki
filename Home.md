@@ -15,7 +15,7 @@ The class starts at 0900, but students can arrive early to make sure their syste
 * **14:00-15:15** [Manipulating Text Files](https://github.com/helio670/bootcamp/blob/master/io/File_IO.ipynb) (Jules)
 
 **Day 2**: Wednesday, April 17th
-
+* **08:30-09:00** Pre-class Q & A and GIT installation (optional)
 * **09:00-10:00** Version Control with Git (Carlos)
 * **10:00-10:45** [Numpy](https://github.com/helio670/bootcamp/blob/master/numpy/IntroNumPy.ipynb) (Brent)
 * **10:45-11:00** Break
